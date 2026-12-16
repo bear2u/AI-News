@@ -1,0 +1,96 @@
+/* Pika Doka Times 어른용 사이트의 디자인 토큰.
+ * 모든 색, 크기, 시간은 여기에서만 정하고 다른 파일은 var()로만 쓴다. */
+:root {
+  /* 종이와 먹 */
+  --paper: #f4efe4;
+  --paper-deep: #ebe4d3;
+  --paper-bright: #fbf8f1;
+  --ink: #211c19;
+  --ink-soft: #473f39;
+  --ink-faint: #665d54;
+  --rule: #cdc3b0;
+  --rule-strong: #211c19;
+
+  /* 강조색은 짙은 자주 하나만 쓴다 */
+  --accent: #6e1f3c;
+  --accent-hover: #55152c;
+  --accent-press: #3f0e20;
+  --accent-wash: #eedcda;
+  --on-accent: #fbf6ee;
+  /* 미리 칠한 핵심 대목에만 쓰는 형광펜. 종이 위에서 튀지 않게 채도를 낮춘 노랑 */
+  --highlighter: #f1dd8c;
+  --disabled-ink: #8d8479;
+
+  /* 글꼴 */
+  --font-serif: 'Noto Serif KR', 'Nanum Myeongjo', 'AppleMyungjo', 'Batang', serif;
+  /* 고딕은 따로 불러오지 않고 기기에 있는 글꼴을 쓴다 */
+  --font-sans: 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif;
+  /* 제호는 이름이 정확히 읽히도록 본문과 같은 명조의 가장 굵은 굵기를 쓴다 */
+  --font-nameplate: 'Noto Serif KR', 'Nanum Myeongjo', 'AppleMyungjo', 'Batang', serif;
+  --font-numeral: 'Noto Serif KR', 'Georgia', 'AppleMyungjo', serif;
+
+  /* 글자 크기 */
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-body-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-md: 1.1875rem;
+  --text-lg: 1.375rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.25rem;
+  --text-display: clamp(2.125rem, 1.4rem + 3.4vw, 4rem);
+  --text-headline: clamp(2rem, 1.5rem + 2vw, 3rem);
+  --text-nameplate: clamp(2.25rem, 1.1rem + 5.6vw, 4.5rem);
+  --text-nameplate-small: clamp(1.75rem, 1.2rem + 2.4vw, 2.5rem);
+  --text-numeral: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem);
+  --text-note: 0.625rem;
+  --reader-scale: 1;
+
+  /* 줄 높이와 굵기 */
+  --leading-tight: 1.22;
+  --leading-snug: 1.4;
+  --leading-relaxed: 1.7;
+  --leading-body: 1.8;
+  --weight-regular: 400;
+  --weight-medium: 600;
+  --weight-bold: 700;
+  --weight-black: 900;
+  --tracking-wide: 0.08em;
+  --tracking-tight: -0.015em;
+  --tracking-nameplate: -0.03em;
+
+  /* 간격 (4px 리듬) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* 선, 모서리, 크기 */
+  --rule-hair: 1px;
+  --rule-thick: 3px;
+  --focus-width: 2px;
+  --focus-offset: 2px;
+  --radius-none: 0;
+  --target-min: 2.75rem;
+  /* 가장 좁은 화면의 읽기 도구 막대에서만 쓰는 누름 영역 */
+  --target-tight: 2.5rem;
+  --icon-size: 1.125rem;
+  --page-max: 78rem;
+  --measure: 38rem;
+  --measure-wide: 46rem;
+  --measure-note: 28rem;
+  --cell-max: 3.25rem;
+  --plate-max: min(56vh, 26rem);
+  --toolbar-offset: 5rem;
+  --fade-size: 2.5rem;
+
+  /* 움직임 */
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
